@@ -2,13 +2,15 @@
 
 Ground control station for MAVLink drones and robots, written in Flutter.
 
-This repository currently holds the **Windows release build** only. The Flutter
-source is not published here yet.
+The Flutter source is not public. This repository has the docs, and the
+Windows build is on the Releases page.
 
-## Running the build
+## Download
 
-Download or clone the repo and run `JerGroundStation.exe`. Keep it next to the
-`.dll` files and the `data/` folder; it will not start on its own.
+Get `JerGroundStation-1.0.0-windows-x64.zip` from
+[Releases](https://github.com/Jerfynn/JerGroundStation/releases/latest), unzip
+it and run `JerGroundStation.exe`. Keep the `.exe` in the same folder as the
+`.dll` files and `data/`.
 
 ## What it does
 

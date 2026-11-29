@@ -1,0 +1,5 @@
+# Windows builds are published as GitHub Releases
+*.exe
+*.dll
+data/
+build/
